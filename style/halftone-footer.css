@@ -1,0 +1,105 @@
+.halftone-footer {
+    position: relative;
+    width: 100%;
+    height: 560px;
+    overflow: hidden;
+    isolation: isolate;
+    background: #0b0a09;
+    color: #f6ecd6;
+}
+
+.halftone-footer__canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.halftone-footer__top {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    padding: clamp(22px, 3.4vw, 40px) clamp(20px, 3.4vw, 44px) 0;
+    font-family: "Courier New", monospace;
+    font-size: 10.5px;
+    line-height: 1.75;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+
+.halftone-footer__brand strong,
+.halftone-footer__brand span {
+    display: block;
+}
+
+.halftone-footer__brand span {
+    color: rgba(246, 236, 214, .48);
+}
+
+.halftone-footer__column h3 {
+    margin: 0 0 4px;
+    color: #a07b41;
+    font: inherit;
+    font-weight: 500;
+}
+
+.halftone-footer__column a {
+    display: block;
+    width: fit-content;
+    color: #f6ecd6;
+    text-decoration: none;
+    opacity: .78;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0 1px;
+    transition: opacity 250ms ease, background-size 350ms cubic-bezier(.2, .7, .1, 1);
+}
+
+.halftone-footer__column a:hover,
+.halftone-footer__column a:focus-visible {
+    opacity: 1;
+    background-size: 100% 1px;
+}
+
+.halftone-footer__rule {
+    position: absolute;
+    z-index: 3;
+    right: clamp(20px, 3.4vw, 44px);
+    bottom: 22px;
+    left: clamp(20px, 3.4vw, 44px);
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid rgba(246, 236, 214, .16);
+    padding-top: 12px;
+}
+
+.halftone-footer__top-button {
+    border: 0;
+    background: none;
+    color: #f6ecd6;
+    cursor: pointer;
+    font-family: "Courier New", monospace;
+    font-size: 10.5px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    opacity: .78;
+}
+
+@media (max-width: 720px) {
+    .halftone-footer {
+        height: 520px;
+    }
+
+    .halftone-footer__top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 18px;
+    }
+
+    .halftone-footer__brand {
+        grid-column: 1 / -1;
+    }
+}
