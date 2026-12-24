@@ -1,63 +1,37 @@
-# Soulnix Solution
-Marketing site for **Soulnix Solution**, a studio founded by Pawan Kumar (S0ULNIX). It presents websites, Meta advertising, reel production, data collection, campaign automation, and cybersecurity essentials.
-Live site: [https://im-soulnix.netlify.app/](https://im-soulnix.netlify.app/)
-## Pages
-| Page | File | Purpose |
-|------|------|---------|
-| Home | `index.html` | Particle hero, scroll-driven process story, footer |
-| About | `about.html` | Founder story, services, values |
-| Work | `work.html` | Filterable service grid |
-| Contact | `contact.html` | Inquiry form and direct email |
-## Features
-- **Particle hero** — `hero.webp` is sampled into an interactive particle field with a Perlin-noise fluid background (`js/script.js`).
-- **Scroll story** — Three-chapter “inkwell” comic sequence on the home page.
-- **Shared overlay menu** — Full-screen navigation with character-split hover (`js/shared-menu.js`).
-- **Halftone footer** — Canvas dots that form the word “soulnix”, with pointer interaction (`js/halftone-footer.js`).
-- **Work filters** — All / Web / Growth / Media cards (`js/work.js`).
-- **Contact form** — Builds a `mailto:` message to `hello@soulnix.com` (`js/contact.js`).
-- **SEO** — Canonical URLs, Open Graph, Twitter cards, JSON-LD, `sitemap.xml`, and `robots.txt`.
-- **HTTPS redirect** — Non-local `http:` visits are sent to `https:`.
-- **Reduced motion** — Canvas effects respect `prefers-reduced-motion`.
-## Stack
-Vanilla HTML, CSS, and JavaScript. No build step, bundler, or backend.
-Fonts: [Inter](https://fonts.google.com/specimen/Inter), [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), and [Courier Prime](https://fonts.google.com/specimen/Courier+Prime) (inner pages).
-Palette: ink `#0b0a09`, cream `#f6ecd6`, paper `#efe8da`, ochre `#a07b41`, red `#711a11`.
-## Project structure
-```
-soulnix/
-├── index.html
-├── about.html
-├── work.html
-├── contact.html
-├── sitemap.xml
-├── robots.txt
-├── assets/          # WebP artwork and social icons
-├── js/
-│   ├── script.js           # Home hero + comic scroll
-│   ├── about.js            # Scroll reveal
-│   ├── work.js             # Filters, reveal, cursor
-│   ├── contact.js          # mailto inquiry
-│   ├── shared-menu.js
-│   └── halftone-footer.js
-└── style/
-    ├── style.css
-    ├── about.css
-    ├── work.css
-    ├── contact.css
-    ├── shared-menu.css
-    └── halftone-footer.css
-```
-## Local development
-Serve the folder over HTTP so assets and scripts load correctly (opening files as `file://` can fail).
-```bash
-# Python
-python -m http.server 8080
-# Node
-npx serve .
-```
-Then open [http://localhost:8080](http://localhost:8080).
-## Contact
-- Email: [hello@soulnix.com](mailto:hello@soulnix.com)
-- Instagram: [s0ulnix](https://www.instagram.com/s0ulnix/)
-- LinkedIn: [soulnix](https://www.linkedin.com/in/soulnix)
-- GitHub: [soulnix](https://github.com/soulnix)
+# Hi 👋, I'm SoulNix
+
+### tech student 
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=soulnix&label=Profile views&color=0e75b6&style=flat" alt="soulnix" /> </p>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=soulnix" alt="soulnix" /></a> </p>
+
+<p align="left"> <a href="https://twitter.com/https://x.com/s0ulnix" target="blank"><img src="https://img.shields.io/twitter/follow/https://x.com/s0ulnix?logo=twitter&style=for-the-badge" alt="https://x.com/s0ulnix" /></a> </p>
+
+- 🔭 I'm currently working on **buliding a tech startup**
+
+- 🌱 I'm currently learning **AI ML **
+
+- 👨‍💻 All of my projects are available at **[https://im-soulnix.netlify.app/](https://im-soulnix.netlify.app/)**
+
+- 📝 I regularly write articles on **[https://im-soulnix.netlify.app/](https://im-soulnix.netlify.app/)**
+
+- 📄 Know about my experiences **[https://im-soulnix.netlify.app/](https://im-soulnix.netlify.app/)**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://github.com/soulnix" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="soulnix" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/soulnix/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/soulnix/" height="30" width="40" /></a>
+<a href="https://instagram.com/https://www.instagram.com/s0ulnix" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/s0ulnix" height="30" width="40" /></a>
+<a href="https://twitter.com/https://x.com/s0ulnix" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/s0ulnix" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/aws" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/firebase" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=firebase" alt="firebase" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nextjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nextjs" alt="nextjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/oracle" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a></p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=soulnix&show_icons=true&locale=en&layout=compact" alt="soulnix" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=soulnix&show_icons=true&locale=en" alt="soulnix" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=soulnix&" alt="soulnix" /></p>
+
